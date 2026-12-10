@@ -43,9 +43,9 @@
     </style>
     <!-- <link rel="icon" type="image/png" href="seal_icon.png"> -->
     <script type="text/javascript" src="hidebib.js"></script>
-    <title>Vanessa Sklyarova</title>
-    <meta name="Vanessa Sklyarova&#39;s CMU Homepage" http-equiv="Content-Type"
-          content="Vanessa Sklyarova&#39;s Homepage">
+    <title>Vanessa Sclearova</title>
+    <meta name="description"
+          content="Vanessa Sclearova&#39;s Homepage">
 
     <link href="css" rel="stylesheet" type="text/css">
     <script>
@@ -73,7 +73,8 @@
     <tbody>
     <tr>
         <td>
-            <p align="center"><font size="7">Vanessa Sklyarova</font><br>
+            <p align="center"><font size="7">Vanessa Sclearova</font><br>
+                <span style="display:inline-block;margin-top:10px;font-size:17px;color:#555">PhD Candidate at MPI-IS and ETH Zurich &nbsp;|&nbsp; Previously at Meta and Samsung</span>
             </p>
             <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
                 <tbody>
@@ -81,22 +82,25 @@
                     <td width="67%" valign="middle" align="justify">
 
 
-                        <p> I am a Ph.D. student  (2023-) at the Max Planck ETH Center for Learning Systems (CLS), jointly supervised by <a href="https://justusthies.github.io/"> Justus Thies </a> (MPI), 
-                            <a href="https://ps.is.mpg.de/person/black"> Michael Black </a> (MPI), <a href="https://ait.ethz.ch/people/hilliges"> Otmar Hilliges </a> (ETH) and  <a href="https://people.inf.ethz.ch/marc.pollefeys/"> Marc Pollefeys </a> (ETH). 
-                            Before that, I worked as a Research Engineer at Samsung AI Center (2021-2023). 
-                            
-                            I obtained my Master's degree (2020-2022) in Data Science from a joint program between 
-                            <a href="https://www.skoltech.ru/en/"> Skolkovo Institute of Science and Technology </a> and <a href="https://mipt.ru/english/"> Moscow Institute of Physics and Technology.</a>
-
-                            <br>
-                        <p>  
-                            My research lies at the intersection of Computer Graphics and Computer Vision, with a focus on developing realistic and versatile digital humans.
-                            <br>
-
+                        <p>
+                            I am a PhD candidate at ETH Zurich and the Max Planck Institute for Intelligent Systems, as part of the Max Planck ETH Center for Learning Systems (CLS).
+                            I am jointly supervised by <a href="https://justusthies.github.io/">Justus Thies</a>,
+                            <a href="https://ps.is.mpg.de/person/black">Michael Black</a>, <a href="https://ait.ethz.ch/people/hilliges">Otmar Hilliges</a> and <a href="https://people.inf.ethz.ch/marc.pollefeys/">Marc Pollefeys</a>.
+                        </p>
+                        <p>
+                            My research is on <b>photorealistic human avatars</b>: reconstructing, generating and animating digital humans from images, video and text.
+                            I work with 3D reconstruction, Gaussian splatting, video diffusion models and physics-based simulation, and specialize in strand-based hair.
+                            My first-author work covers avatar animation (<a href="#DynHair">DynHair</a>, ECCV 2026), text-to-3D generation (<a href="#HAAR">HAAR</a>, CVPR 2024),
+                            single-image reconstruction (<a href="#Im2Haircut">Im2Haircut</a>, ICCV 2025) and multi-view reconstruction
+                            (<a href="#NeuralHaircut">Neural Haircut</a>, ICCV 2023 Oral; <a href="#NeuralFur">NeuralFur</a>, 3DV 2026 Oral and Best Paper Runner-Up).
+                        </p>
+                        <p>
+                            In 2026, I was a Research Scientist Intern at Meta Reality Labs in Zurich. Before my PhD, I was a Research Engineer at Samsung AI Center.
                         </p>
                         <p align="center">
                             <a href="mailto:vanessasclearova@gmail.com">Email</a> &nbsp;/&nbsp;
                             <a href="assets/CV.pdf" target="_blank">CV</a> &nbsp;/&nbsp;
+                            <a href="https://scholar.google.com/citations?user=7ez3M0AAAAAJ&amp;hl=en">Google Scholar</a> &nbsp;/&nbsp;
                             <a href="https://github.com/Vanessik"> GitHub</a>&nbsp;/&nbsp;
                             <a href="https://x.com/ness_pirs"> Twitter </a> &nbsp;/&nbsp;
                             <a href="https://www.linkedin.com/in/vanessa-sclearova-3599b8282/"> Linkedin </a> 
@@ -122,6 +126,44 @@
                     <td>
                         <h2 id="publications">Publications</h2></td>
                 </tr>
+
+<tr bgcolor="#ffffd0">
+   <td style="padding:20px;width:20%;vertical-align:middle"><a href="https://dynhair.is.tue.mpg.de/media/upload/teaser.png" style="display:block;width:200px;overflow:hidden"><img src="https://dynhair.is.tue.mpg.de/media/upload/teaser.png" style="display:block;width:280px;max-width:none"></a>
+    </td>
+    <td width="58%" valign="top">
+        
+        <a href="https://dynhair.is.tue.mpg.de/" id="DynHair">
+            <heading>DynHair: Head Avatars with Dynamic Explicit Hair</heading>
+        </a>
+        <br>
+        
+        <b>Vanessa Sklyarova</b><sup>*</sup>,
+        Haonan Chen<sup>*</sup>,
+        <a href="https://bernakabadayi.github.io">Berna Kabadayi</a>,
+        <a href="https://tobias-kirschstein.github.io/">Tobias Kirschstein</a>,
+        <a href="https://zc-alexfan.github.io/">Zicong Fan</a>,
+        <a href="https://xiwang1212.github.io/homepage/">Xi Wang</a>,
+        <a href="https://virtualhumans.mpi-inf.mpg.de/people/pons-moll.html">Gerard Pons-Moll</a>,
+        <a href="https://niessnerlab.org/">Matthias Nießner</a>,
+        <a href="https://people.inf.ethz.ch/marc.pollefeys/">Marc Pollefeys</a>,
+        <a href="https://ps.is.mpg.de/person/black">Michael J. Black</a><sup>&dagger;</sup>,
+        <a href="https://justusthies.github.io">Justus Thies</a><sup>&dagger;</sup>
+        <br>
+        <em>European Conference on Computer Vision (ECCV) 2026</em>
+        <br>
+        <a href="https://dynhair.is.tue.mpg.de/">Project page</a>
+        /
+        <a href="https://github.com/Vanessik/DynHair">Code</a>
+        /
+        <a href="https://arxiv.org/abs/2607.23861">arXiv</a>
+        <p></p>
+        <sup>*</sup>Equal contribution, <sup>&dagger;</sup>Equal supervision
+        <p>
+            Animatable head avatars with strand-based hair whose dynamics are learned from multi-view video, so that it moves realistically with the head.
+        </p>
+    </td>
+</tr>
+
 
 <tr>
    <td style="padding:20px;width:20%;vertical-align:middle"><a href="assets/mochi.png"><img src="assets/mochi.png" width="200"></a>
@@ -160,7 +202,7 @@
     </td>
     <td width="58%" valign="top">
         
-        <a href="https://phys-head.github.io/">
+        <a href="https://phys-head.github.io/" id="PhysHead">
             <heading>PhysHead: Simulation-Ready Gaussian Head Avatars</heading>
         </a>
         <br>
@@ -220,6 +262,35 @@
 </tr>
                     
 <tr>
+   <td style="padding:20px;width:20%;vertical-align:middle"><a href="assets/vid2haircut.gif"><img src="assets/vid2haircut.gif" width="150"></a>
+    </td>
+    <td width="58%" valign="top">
+        
+        <a href="https://fatma18f.github.io/Vid2Haircut/" id="Vid2Haircut">
+            <heading>Vid2Haircut: 3D Strand-Based Hairstyle Reconstruction from Video</heading>
+        </a>
+        <br>
+        
+        <a href="https://www.linkedin.com/in/fatma-ben-ayed">Fatma Ben Ayed</a>,
+        <a href="https://is.mpg.de/person/gbecherini">Giorgio Becherini</a>,
+        <a href="https://justusthies.github.io">Justus Thies</a>,
+        <b>Vanessa Sklyarova</b>
+        <br>
+        <em><a href="https://eg2026.github.io/">Eurographics 2026 (Short Papers)</a>, <a href="https://physhuman.github.io/">PhysHuman Workshop CVPR 2026</a></em>
+        <br>
+        <a href="https://fatma18f.github.io/Vid2Haircut/">Project page</a>
+        /
+        <a href="https://diglib.eg.org/items/b901f87c-a9fd-4ff6-964f-c8dd10e03fe1">Paper</a>
+        /
+        <a href="https://github.com/fatma18F/Vid2Haircut-code">Code</a>
+        <p>
+            Strand-based 3D hair reconstruction from a short monocular video, using natural head motion to recover regions hidden in a single view.
+        </p>
+    </td>
+</tr>
+
+
+<tr>
     <td style="padding:20px;width:20%;vertical-align:middle"><a href="assets/star.png"><img src="assets/star.png" width="200"></a>
     </td>
     <td width="58%" valign="top">
@@ -229,13 +300,13 @@
         </a>
         <br>
         
-        <a href="https://zielon.github.io/">Wojciech Zielonka*</a>
+        <a href="https://zielon.github.io/">Wojciech Zielonka*</a>,
         <a href="https://tobias-kirschstein.github.io/">Tobias Kirschstein*</a>,
         <a href="https://sites.google.com/site/bolkartt/">Timo Bolkart*</a>,
         <a href="https://simongiebenhain.github.io/">Simon Giebenhain</a>,
         <b>Vanessa Sklyarova</b>,
-        <a href="">Xiang Deng</a>,
-        <a href="">Donglai Xiang</a>,
+        <a href="https://scholar.google.com/citations?user=X0U6Yj0zg7gC">Xiang Deng</a>,
+        <a href="https://xiangdonglai.github.io/">Donglai Xiang</a>,
         <a href="https://shunsukesaito.github.io/">Shunsuke Saito</a>,
         <a href="http://www.liuyebin.com/">Yebin Liu</a>,
         <a href="https://www.niessnerlab.org/">Matthias Nießner</a>,
@@ -247,9 +318,7 @@
         /
         <a href="https://github.com/Zielon/how-to-build-digital-humans">Code</a>
         /
-        <a href="">video</a>
-        /
-        <a href="">arXiv</a>
+        <a href="https://arxiv.org/abs/2607.04341">arXiv</a>
         <p></p>
         <sup>*</sup>Equal contribution
         <p>
@@ -261,26 +330,25 @@
 
 
                     
-<tr>
+<tr bgcolor="#ffffd0">
                 <td style="padding:20px;width:20%;vertical-align:middle"><a href="assets/neuralfur.gif"><img src="assets/neuralfur.gif" width="200"></a>
                 </td>
                 <td width="58%" valign="top">
                         
-              <a href="https://neuralfur.is.tue.mpg.de/">
+              <a href="https://neuralfur.is.tue.mpg.de/" id="NeuralFur">
                   <heading>NeuralFur: Animal Fur Reconstruction From Multi-View Images</heading>
               </a>
               <br>
                 <b> Vanessa Sklyarova*</b>,
                 <a href="https://bernakabadayi.github.io/"> Berna Kabadayi* </a>,
                <a href="https://www.linkedin.com/in/anastasios-yiann/"> Anastasios Yiannakidis</a>,
-                <a href="is.mpg.de/person/gbecherini"> Giorgio Becherini </a>,    
+                <a href="https://is.mpg.de/person/gbecherini"> Giorgio Becherini </a>,    
               <a href="https://ps.is.mpg.de/person/black">Michael J. Black</a>,
               <a href="https://justusthies.github.io/">Justus Thies</a>
               <br>
-               <em><a href="https://3dvconf.github.io/2026/"> International Conference on 3D Vision 2026 (3DV)
-                                2026 <FONT COLOR="#ff0000">(Oral presentation)</FONT> </a></href> </em> </a></href> </em>
+               <em><a href="https://3dvconf.github.io/2026/">International Conference on 3D Vision (3DV) 2026 <FONT COLOR="#ff0000">(Oral presentation)</FONT></a></em>
               <br>
-               <FONT COLOR="#ff0000">Best papper runner up award</FONT>
+               <FONT COLOR="#ff0000">Best Paper Runner-Up Award</FONT>
                 <br>
               <a href="https://neuralfur.is.tue.mpg.de/">Project page</a>
               /
@@ -304,14 +372,14 @@
                 </td>
                 <td width="58%" valign="top">
                         
-              <a href="https://im2haircut.is.tue.mpg.de/">
+              <a href="https://im2haircut.is.tue.mpg.de/" id="Im2Haircut">
                   <heading>Im2Haircut: Single-view Strand-based Hair Reconstruction for Human Avatars</heading>
               </a>
               <br>
                 <b> Vanessa Sklyarova</b>,
                 <a href="https://egorzakharov.github.io/"> Egor Zakharov</a>,
                <a href="https://malteprinzler.github.io/"> Malte Prinzler</a>,
-                <a href="is.mpg.de/person/gbecherini"> Giorgio Becherini </a>,    
+                <a href="https://is.mpg.de/person/gbecherini"> Giorgio Becherini </a>,    
               <a href="https://ps.is.mpg.de/person/black">Michael J. Black</a>,
               <a href="https://justusthies.github.io/">Justus Thies</a>
               <br>
@@ -335,7 +403,7 @@
                     
 
                 <tr>
-                    <td style="padding:20px;width:20%;vertical-align:middle"><a href="assets/gaus_haircut_gif.gif"><img src="assets/joker.gif" width="200"></a>
+                    <td style="padding:20px;width:20%;vertical-align:middle"><a href="assets/joker.gif"><img src="assets/joker.gif" width="200"></a>
                     </td>
                     <td width="58%" valign="top">
                         
@@ -437,7 +505,7 @@
                 </tr>
                     
                 
-                <tr>
+                <tr bgcolor="#ffffd0">
                     <td style="padding:20px;width:20%;vertical-align:middle">
                         <a href="assets/neuralhaircut.gif">
                             <img src="assets/neuralhaircut.gif" width="200"></a>
@@ -496,6 +564,138 @@
                
 
                 </td>
+                </tr>
+                </tbody>
+            </table>
+
+            <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+                <tbody>
+                <tr>
+                    <td colspan="2" style="padding-bottom:0">
+                        <h2 id="experience">Industry Experience</h2>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="24%" valign="middle" style="padding:12px 20px"><img src="assets/logo_meta.svg" alt="Meta" width="130" onerror="this.style.display='none'"></td>
+                    <td valign="middle" style="padding:12px 20px">
+                        <b>Research Scientist Intern</b>, <a href="https://tech.facebook.com/reality-labs/">Meta Reality Labs</a>, Zurich
+                        <br>
+                        <em>Jun 2026 - Nov 2026</em>
+                        <br>
+                        Focus: video diffusion models.
+                    </td>
+                </tr>
+                <tr>
+                    <td width="24%" valign="middle" style="padding:12px 20px"><img src="assets/logo_samsung.svg" alt="Samsung" width="130" onerror="this.style.display='none'"></td>
+                    <td valign="middle" style="padding:12px 20px">
+                        <b>Research Engineer</b>, Samsung AI Center
+                        <br>
+                        <em>Aug 2021 - Jun 2023</em>
+                        <br>
+                        Focus: human head avatars and strand-based hair reconstruction. Led to <a href="#NeuralHaircut">Neural Haircut</a> (ICCV 2023), <a href="#ROME">ROME</a> (ECCV 2022) and a <a href="https://patents.google.com/patent/US12169900B2/en">U.S. patent</a>.
+                    </td>
+                </tr>
+                <tr>
+                    <td width="24%" valign="middle" style="padding:12px 20px"><img src="assets/logo_huawei.svg" alt="Huawei" width="60" onerror="this.style.display='none'"></td>
+                    <td valign="middle" style="padding:12px 20px">
+                        <b>Intern</b>, Huawei
+                        <br>
+                        <em>Jun 2020 - Oct 2020</em>
+                        <br>
+                        Focus: low-bit quantization of Transformer and CNN models.
+                    </td>
+                </tr>
+                </tbody>
+            </table>
+
+            <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+                <tbody>
+                <tr>
+                    <td colspan="2" style="padding-bottom:0">
+                        <h2 id="education">Education</h2>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="24%" valign="middle" style="padding:12px 20px"><img src="assets/logo_cls.png" alt="Max Planck ETH Center for Learning Systems" width="170" onerror="this.style.display='none'"></td>
+                    <td valign="middle" style="padding:12px 20px">
+                        <b>Ph.D. in Computer Science</b>, <a href="https://ethz.ch/en.html">ETH Zurich</a> and <a href="https://is.mpg.de/ps/">Max Planck Institute for Intelligent Systems</a>
+                        <br>
+                        <em>2023 - Present</em>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="24%" valign="middle" style="padding:12px 20px"><img src="assets/logo_skoltech.png" alt="Skoltech" width="130" onerror="this.style.display='none'"></td>
+                    <td valign="middle" style="padding:12px 20px">
+                        <b>M.Sc. in Data Science</b>, <a href="https://www.skoltech.ru/en/">Skoltech</a>, joint program with <b>M.Sc. in Applied Mathematics and Physics</b>, <a href="https://mipt.ru/english/">MIPT</a>
+                        <br>
+                        <em>Graduated 2022</em>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="24%" valign="middle" style="padding:12px 20px"><img src="assets/logo_mipt.png" alt="MIPT" width="130" onerror="this.style.display='none'"></td>
+                    <td valign="middle" style="padding:12px 20px">
+                        <b>B.Sc. in Applied Mathematics and Physics</b>, <a href="https://mipt.ru/english/">MIPT</a>
+                        <br>
+                        <em>Graduated 2020</em>
+                    </td>
+                </tr>
+                </tbody>
+            </table>
+
+            <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+                <tbody>
+                <tr>
+                    <td colspan="2" style="padding-bottom:0">
+                        <h2 id="talks">Selected Talks</h2>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="24%" valign="top" style="padding:8px 20px">CVPR 2026</td>
+                    <td valign="top" style="padding:8px 20px">
+                        <b>Modeling Strand-based Hairstyles for Digital Human Avatars</b>
+                        <br>
+                        <em>Keynote, P3HA Workshop</em>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="24%" valign="top" style="padding:8px 20px">3DV 2026</td>
+                    <td valign="top" style="padding:8px 20px">
+                        <b>NeuralFur: Animal Fur Reconstruction From Multi-View Images</b>
+                        <br>
+                        <em>Oral presentation, Vancouver</em>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="24%" valign="top" style="padding:8px 20px">ETH AI Center, 2026</td>
+                    <td valign="top" style="padding:8px 20px">
+                        <b>Modeling Realistic Hairstyles for Digital Human Avatars</b>
+                        <br>
+                        <em>Invited talk</em>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="24%" valign="top" style="padding:8px 20px">Google Zurich, 2024</td>
+                    <td valign="top" style="padding:8px 20px">
+                        <b>Generating Realistic 3D Hair Geometry for Human Avatars</b>
+                        <br>
+                        <em>Invited talk</em>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="24%" valign="top" style="padding:8px 20px">FAU Erlangen, 2023</td>
+                    <td valign="top" style="padding:8px 20px">
+                        <b>Text-Conditioned Generative Model of 3D Strand-based Human Hairstyles</b>
+                        <br>
+                        <em>Talk</em>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="24%" valign="top" style="padding:8px 20px">ICCV 2023</td>
+                    <td valign="top" style="padding:8px 20px">
+                        <b>Neural Haircut: Prior-Guided Strand-Based Hair Reconstruction</b>
+                        <br>
+                        <em>Oral presentation, Paris</em>
+                    </td>
                 </tr>
                 </tbody>
             </table>
